@@ -4,14 +4,17 @@ A Python tool that validates VM details, saves them to JSON, and simulates provi
 Setup
 On Arch Linux, install prerequisites and create a virtual environment:
 
-```sudo pacman -Syu --needed python git bash sudo
+```
+sudo pacman -Syu --needed python git bash sudo
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt```
+python -m pip install -r requirements.txt
+```
 
-Run
 
-```python infra_simulator.py```
+```
+python infra_simulator.py
+```
 
 Enter VM details, then type done. The default is a dry run. Configurations are saved to configs/instances.json; logs are written to logs/provisioning.log.
 
